@@ -1,0 +1,15 @@
+# Environment
+.env
+venv/
+
+# Python
+__pycache__/
+
+# Conversations (auto-generated at runtime)
+conversations.json
+
+# IDE
+.idea/
+
+# OS
+Thumbs.db
